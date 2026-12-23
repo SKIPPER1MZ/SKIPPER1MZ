@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="title desc">
+  <title id="title">Mohd Zaid · Developer tools for video creators</title>
+  <desc id="desc">A mint play button surrounded by coral and violet video frames over a dark editing timeline.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="0.25">
+      <stop stop-color="#0c1824"/><stop offset="1" stop-color="#193747"/>
+    </linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#98c6d6" opacity=".3"/>
+    </pattern>
+    <pattern id="ticks" width="20" height="10" patternUnits="userSpaceOnUse">
+      <path d="M1 0V9" stroke="#88a7b3" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+  <rect x="651" y="8" width="530" height="275" fill="url(#grid)"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <rect x="61" y="54" width="39" height="7" rx="3.5" fill="#65ddca"/>
+    <text x="119" y="65" font-size="20" font-weight="600" letter-spacing="4" fill="#83e7d7">SKIPPER1MZ</text>
+    <text x="55" y="169" font-size="92" font-weight="700" letter-spacing="-4" fill="#f7f6ee">Mohd Zaid</text>
+    <text x="60" y="232" font-size="32" fill="#d1e0e7">Building tools for video creators</text>
+  </g>
+  <g fill="none" stroke-width="2" opacity=".5">
+    <circle cx="912" cy="143" r="129" stroke="#57828f"/>
+    <path d="M661 143H1164" stroke="#6593a1" stroke-dasharray="6 8"/>
+  </g>
+  <g transform="rotate(-17 851 137)">
+    <rect x="776" y="64" width="153" height="155" rx="24" fill="#ffab7b"/>
+    <path d="M798 112v48m12-73v98m12-73v48m12-28v14" stroke="#483536" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g transform="rotate(17 973 137)">
+    <rect x="896" y="64" width="153" height="155" rx="24" fill="#bcb4ff"/>
+    <path d="M1000 183v-26m13 26v-65m13 65V91" stroke="#403964" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <rect x="829" y="42" width="166" height="187" rx="29" fill="#63deca" stroke="#12293a" stroke-width="7"/>
+  <path d="M892 99Q886 96 886 104V168Q886 176 893 172L949 141Q956 136 949 131Z" fill="#102330"/>
+  <rect x="701" y="250" width="429" height="10" fill="url(#ticks)"/>
+  <path d="M905 242h14l-7 10zM912 249v23" stroke="#ffab7b" stroke-width="3" fill="#ffab7b"/>
+</svg>
